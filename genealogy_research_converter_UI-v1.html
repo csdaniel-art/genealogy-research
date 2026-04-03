@@ -1,0 +1,179 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 18.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 18.0px Helvetica; min-height: 22.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="hu"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;title&gt;Genealógiai dátum konverter&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1">body {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-family: Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #f7f7f7;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 20px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.container {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>max-width: 500px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin: auto;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>box-shadow: 0 4px 12px rgba(0,0,0,0.15);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">h2 {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 0;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">label {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: bold;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">input, select, button {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: 1px solid #ccc;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">button {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #2d6cdf;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 15px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">button:hover {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #1f4ea8;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.result {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #eef3ff;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 8px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.note {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: #666;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 10px;</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="container"&gt;</p>
+<p class="p1">&lt;h2&gt;📜 Genealógiai dátum konverter&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;label&gt;Dátum:&lt;/label&gt;</p>
+<p class="p1">&lt;input type="date" id="dateInput"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;label&gt;Forrás naptár:&lt;/label&gt;</p>
+<p class="p1">&lt;select id="fromCalendar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;option value="gregorian"&gt;Gergelyi (Gregorián)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;option value="julian"&gt;Julián&lt;/option&gt;</p>
+<p class="p1">&lt;/select&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button onclick="convert()"&gt;Átváltás&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="result" id="result"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="note"&gt;</p>
+<p class="p1">⚠️ Megjegyzés:&lt;br&gt;</p>
+<p class="p1">- 1582 előtt a legtöbb európai dátum Julián.&lt;br&gt;</p>
+<p class="p1">- Az eltérés 10–13 nap (időszaktól függően).&lt;br&gt;</p>
+<p class="p1">- Zsidó dátum közelítő számítás (genealógiai célra megfelelő).</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">// Julián ↔ Gregorián konverzió (egyszerűsített)</p>
+<p class="p1">function julianToGregorian(date) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let d = new Date(date);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let year = d.getFullYear();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>let shift = 10;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (year &gt;= 1700) shift = 11;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (year &gt;= 1800) shift = 12;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (year &gt;= 1900) shift = 13;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>d.setDate(d.getDate() + shift);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>return d;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function gregorianToJulian(date) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let d = new Date(date);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let year = d.getFullYear();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>let shift = 10;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (year &gt;= 1700) shift = 11;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (year &gt;= 1800) shift = 12;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (year &gt;= 1900) shift = 13;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>d.setDate(d.getDate() - shift);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>return d;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">// nagyon egyszerű Hebrew approx</p>
+<p class="p1">function gregorianToHebrew(date) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let d = new Date(date);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let year = d.getFullYear() + 3760;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>return `${year} (közelítő)`;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function formatDate(d) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>return d.toISOString().split("T")[0];</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function convert() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let input = document.getElementById("dateInput").value;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let from = document.getElementById("fromCalendar").value;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (!input) return;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>let date = new Date(input);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>let greg, jul;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (from === "gregorian") {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>greg = date;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>jul = gregorianToJulian(date);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>jul = date;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>greg = julianToGregorian(date);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>let heb = gregorianToHebrew(greg);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("result").innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;b&gt;📅 Gergelyi:&lt;/b&gt; ${formatDate(greg)} (NS)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;b&gt;📅 Julián:&lt;/b&gt; ${formatDate(jul)} (OS)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;b&gt;✡️ Zsidó év:&lt;/b&gt; ${heb}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>`;</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
